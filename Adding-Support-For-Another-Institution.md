@@ -37,7 +37,8 @@ You can look at the Zions Bank implementation ([lib/syrup/institutions/zions_ban
         * `fetch_accounts` - Returns an array of `Account` objects representing all accounts at the institution
         * `fetch_account` - Accepts an `account_id`. Either returns one `Account` or an array like `fetch_accounts` where one of the accounts in the array has the corresponding `account_id`.
         * `fetch_transactions` - Accepts an `account_id`, a `starting_at` date, and an `ending_at` date. Returns an array of `Transaction` objects. The dates are both inclusive (eg. 2011-01-01 to 2011-01-31 returns all transactions for January).
-5. **Submit a pull request** and I'll review it and accept it!
+5. You can create a test file (e.g. `./spec/syrup/institutions/your_institution_spec.rb`) to try out your code. To run your tests use the `rspec ./path/to/test.rb` command.
+6. **Submit a pull request** and I'll review it and accept it!
 
 Each of the fetching methods will have access to three properties: `username`, `password`, and a Hash of `secret_questions` where the key is the question and the value is the answer.
 
